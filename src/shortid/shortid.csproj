@@ -6,7 +6,7 @@
         <PackageIcon>logo.png</PackageIcon>
         <RepositoryUrl>https://github.com/bolorundurowb/shortid/</RepositoryUrl>
         <PackageReadmeFile>README.md</PackageReadmeFile>
-        <PackageTags>shortid short id databse identifier key primarykey mongodb sql</PackageTags>
+        <PackageTags>shortid short id database identifier key primarykey mongodb sql</PackageTags>
         <PackageReleaseNotes>- Add project icon</PackageReleaseNotes>
         <Authors>Winner-Timothy Bolorunduro</Authors>
         <Description>A library that generates random identifiers with a minimum length of 8 characters. Identifiers generated can be used as primary keys for databases or unique identifiers.</Description>
