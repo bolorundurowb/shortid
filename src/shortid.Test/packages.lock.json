@@ -20,9 +20,9 @@
       },
       "OmniAssert": {
         "type": "Direct",
-        "requested": "[1.1.2, )",
-        "resolved": "1.1.2",
-        "contentHash": "AIvSSKBaGN65RDrQYQhgnBRKOiWbB3CATwYQ7I6zchZURN2oUg3gOUDh0Xi/XRqcLSOhoYPUsXZVAzi86789Nw=="
+        "requested": "[2.3.0, )",
+        "resolved": "2.3.0",
+        "contentHash": "2xTOtYo2NrdNA3aw8ZXXqqQta+BGTUp6AK9QgaMwScaIz38ssGpZ9XPEi2Z9trSkAqXaMhqoUf21/hz+tjSUDw=="
       },
       "xunit": {
         "type": "Direct",
